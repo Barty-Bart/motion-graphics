@@ -61,6 +61,24 @@ Pick the skills you want. It works in Claude Code and other agents that read ski
 
 [Full guide →](skills/sound-effects/README.md)
 
+## Edit Labs AI — paper-collage video plugin
+
+[`edit-labs-ai/`](edit-labs-ai/README.md) is a skill pack for vertical paper-collage videos (1080×1920, 24 fps). Each skill is a folder with a `SKILL.md`; they share the local engine in `edit-labs-ai/motor/` and the rules in `edit-labs-ai/REGRAS.md` (so `CLAUDE_PLUGIN_ROOT` = `edit-labs-ai/`).
+
+| Skill | What it does |
+|---|---|
+| [`explicador-vox`](edit-labs-ai/skills/explicador-vox/SKILL.md) | 30–60 s Vox-style explainer with voice: paper collage, 12 qps stepped motion, camera beats, captions, measured sound, local render. |
+| [`colagem-camadas`](edit-labs-ai/skills/colagem-camadas/SKILL.md) | Layered paper collage that lifts registered layers to show what is inside a body, object, planet or machine. |
+| [`colagem-historia`](edit-labs-ai/skills/colagem-historia/SKILL.md) | Short history-curiosity reel without voice: old paper, real period photos and a red pen line that measures and traces. |
+| [`motion-arquivo`](edit-labs-ai/skills/motion-arquivo/SKILL.md) | Narrated archive-paper documentary style: 10 qps, every spoken word becomes an event on screen. |
+| [`motion-vox`](edit-labs-ai/skills/motion-vox/SKILL.md) | Editorial motion graphics and burned-in captions over a talking head or podcast clip. |
+| [`corte-viral`](edit-labs-ai/skills/corte-viral/SKILL.md) | Turns long podcasts, interviews and lives into vertical 9:16 clips. |
+| [`decupagem-inteligente`](edit-labs-ai/skills/decupagem-inteligente/SKILL.md) | Edits raw footage end to end in gated phases (F0–F7): retakes, silence cuts, audit, motion plan, captions, master. |
+| [`time-motion`](edit-labs-ai/skills/time-motion/SKILL.md) | Four parallel agents (references, motion director, insets, sound) prepare an edit; assembling needs the invideo connector. |
+| [`edit-labs-ai`](edit-labs-ai/skills/edit-labs-ai/SKILL.md) | Entry point: picks the right style and walks the project from brief to delivery. |
+
+To use it, point your agent at the plugin root `edit-labs-ai/` (in OpenCode: `"skills": ["./edit-labs-ai/skills"]`, with `edit-labs-ai/` as the plugin root). It needs `ffmpeg` and Python 3.10–3.12; the render engine lives in `edit-labs-ai/motor/colagem/`. Fonts: Inter (OFL). Image and sound licences of each project live in that project's `CREDITOS.md`.
+
 ## Licence
 
 MIT. Geist fonts: SIL Open Font License. Icon paths adapted from Lucide (ISC). Sound effects in `skills/sound-effects/sfx/`: CC0 1.0 (see that skill's [`LICENSES.md`](skills/sound-effects/LICENSES.md)). Sound-pass method by Vox ([@Voxyz_ai](https://x.com/Voxyz_ai/status/2109358372873183564)); full credits are in each skill's README.
