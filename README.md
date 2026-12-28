@@ -61,6 +61,36 @@ Pick the skills you want. It works in Claude Code and other agents that read ski
 
 [Full guide →](skills/sound-effects/README.md)
 
+## Included skill packs
+
+### Motion Graphics Skill Pack — Charlie Hills (MIT)
+
+15 code-driven motion design skills from [`charlie947/motion-graphics-skills`](https://github.com/charlie947/motion-graphics-skills) (MIT — licence in [`third_party_licenses/`](third_party_licenses/charlie947-motion-graphics-skills-LICENSE.txt)). Each frame is HTML/CSS/JS rendered to MP4.
+
+| Skill | What it does |
+|---|---|
+| [`vox-explainer`](skills/vox-explainer/SKILL.md) | 30–60 s Vox-style documentary explainer in code: torn paper, halftone, condensed type, motion on twos. |
+| [`animated-chart`](skills/animated-chart/SKILL.md) | Animated charts and data reveals. |
+| [`apple-launch-film`](skills/apple-launch-film/SKILL.md) | Apple-style product launch film. |
+| [`brand-intake`](skills/brand-intake/SKILL.md) | Turns a brand into a reusable design system for motion. |
+| [`launch-video`](skills/launch-video/SKILL.md) | Product launch video. |
+| [`loop-cover`](skills/loop-cover/SKILL.md) | Seamless looping cover / hero animation. |
+| [`milestone-reveal`](skills/milestone-reveal/SKILL.md) | Milestone / number reveal. |
+| [`model-showdown`](skills/model-showdown/SKILL.md) | Side-by-side comparison video. |
+| [`motion-brief-writer`](skills/motion-brief-writer/SKILL.md) | Writes the motion brief. |
+| [`motion-effects`](skills/motion-effects/SKILL.md) | Library of motion effects (with `references/effects.md`). |
+| [`motion-prompt-writer`](skills/motion-prompt-writer/SKILL.md) | Writes prompts for motion generation. |
+| [`newsletter-promo`](skills/newsletter-promo/SKILL.md) | Newsletter / promo spot. |
+| [`reel-export`](skills/reel-export/SKILL.md) | Exports vertical reels. |
+| [`reference-to-motion`](skills/reference-to-motion/SKILL.md) | Recreates a reference video's motion in code. |
+| [`title-sequence-3d`](skills/title-sequence-3d/SKILL.md) | 3D title sequence. |
+
+### Remotion Agent Skills — Remotion (Remotion License)
+
+14 official agent skills from [`remotion-dev/remotion`](https://github.com/remotion-dev/remotion/tree/main/packages/skills) (`packages/skills`, v4.0.552), for making videos as React code. Remotion's licence is in [`third_party_licenses/remotion-LICENSE.md`](third_party_licenses/remotion-LICENSE.md) (free for individuals and companies up to 3 people; larger companies need a company licence).
+
+`remotion-best-practices` · `remotion-create` · `remotion-captions` · `remotion-docs` · `remotion-elements` · `remotion-interactivity` · `remotion-license` · `remotion-maps` · `remotion-markup` · `remotion-multimedia` · `remotion-render` · `remotion-saas` · `remotion-studio` · `remotion-upgrade` — each skill is a folder in [`skills/`](skills/) with a `SKILL.md`. To use them you need Node.js and a Remotion project (`npx create-video@latest`); inside a project, `npx remotion skills add` installs the same skills. This repository only carries the skill instructions.
+
 ## Edit Labs AI — paper-collage video plugin
 
 [`edit-labs-ai/`](edit-labs-ai/README.md) is a skill pack for vertical paper-collage videos (1080×1920, 24 fps). Each skill is a folder with a `SKILL.md`; they share the local engine in `edit-labs-ai/motor/` and the rules in `edit-labs-ai/REGRAS.md` (so `CLAUDE_PLUGIN_ROOT` = `edit-labs-ai/`).
