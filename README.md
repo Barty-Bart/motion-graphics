@@ -91,6 +91,29 @@ Pick the skills you want. It works in Claude Code and other agents that read ski
 
 `remotion-best-practices` · `remotion-create` · `remotion-captions` · `remotion-docs` · `remotion-elements` · `remotion-interactivity` · `remotion-license` · `remotion-maps` · `remotion-markup` · `remotion-multimedia` · `remotion-render` · `remotion-saas` · `remotion-studio` · `remotion-upgrade` — each skill is a folder in [`skills/`](skills/) with a `SKILL.md`. To use them you need Node.js and a Remotion project (`npx create-video@latest`); inside a project, `npx remotion skills add` installs the same skills. This repository only carries the skill instructions.
 
+### Paper collage, cutout & tactile editing packs (MIT / Apache-2.0)
+
+More told-in-paper skills — torn paper, die-cut photo stickers, tape, stamps, halftone, hard-shadow stickers and physical motion — plus the HyperFrames base and helpers they read. Licences are in [`third_party_licenses/`](third_party_licenses).
+
+| Skill | What it does | Source · licence |
+|---|---|---|
+| [`hyperframes`](skills/hyperframes/SKILL.md) | Base skill for HyperFrames (HTML rendered to video): render contract, work loop, frame presets. Read first by the HyperFrames skills below. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · Apache-2.0 |
+| [`hyperframes-cli`](skills/hyperframes-cli/SKILL.md) | HyperFrames CLI: scaffold, check frames, edit timeline, preview, render, share. | heygen-com/hyperframes · Apache-2.0 |
+| [`media-use`](skills/media-use/SKILL.md) | Gets or makes any media (music, SFX, images, cutouts, grades) for a HyperFrames video. | heygen-com/hyperframes · Apache-2.0 |
+| [`style-sampling`](skills/style-sampling/SKILL.md) | Makes a new episode in a proven style (e.g. Collage Explainer) on your topic. | heygen-com/hyperframes · Apache-2.0 |
+| [`hyperframes-tactile-collage`](skills/hyperframes-tactile-collage/SKILL.md) | Tactile paper-collage style system: warm paper, cutout layers, ink marks, tape, stamps, notebook diagrams, physical motion. | [audrey-560/hyperframes-tactile-collage](https://github.com/audrey-560/hyperframes-tactile-collage) · MIT |
+| [`hyperframes-cinematic-caption`](skills/hyperframes-cinematic-caption/SKILL.md) | Designed cinematic captions: hero words as ordered mixed-case stacks around the subject. | [audrey-560/hyperframes-cinematic-caption](https://github.com/audrey-560/hyperframes-cinematic-caption) · MIT |
+| [`paper-collage`](skills/paper-collage/SKILL.md) | DIY scrapbook / mixed-media stop-motion kit: torn paper labels, die-cut photo stickers, crumpled grid paper, three example scenes, storyboard generator. | [rafiimanggala/paper-collage-skill](https://github.com/rafiimanggala/paper-collage-skill) · MIT |
+| [`vox-paper-collage-skill`](skills/vox-paper-collage-skill/SKILL.md) | Vox-style paper-cutout explainer workflow: independent layers for subjects and props, front/back occlusion, semantic camera (docs in Chinese). | [junjieliu879-hub/vox-paper-collage-skill](https://github.com/junjieliu879-hub/vox-paper-collage-skill) · MIT |
+| [`paper-collage-promo`](skills/paper-collage-promo/SKILL.md) | Remotion template for paper-collage promos: torn edges, halftone dots, hard-shadow stickers, 120 BPM beat cut (docs in Chinese). | [Dayword/paper-collage-skill](https://github.com/Dayword/paper-collage-skill) · MIT |
+| [`motion-graphics`](skills/motion-graphics/SKILL.md) | Remotion motion-graphics skill: official-asset research preflight, reference selection, build authorisation. | [Liamrjohnston/remotion-motion-graphics-skill](https://github.com/Liamrjohnston/remotion-motion-graphics-skill) · MIT |
+| [`cinematic-camera`](skills/cinematic-camera/SKILL.md) | Continuous-scene Remotion camera system. | Liamrjohnston/remotion-motion-graphics-skill · MIT |
+| [`article-highlights`](skills/article-highlights/SKILL.md) | Editorial Remotion article inserts with layered highlights. | Liamrjohnston/remotion-motion-graphics-skill · MIT |
+| [`terminal-inserts`](skills/terminal-inserts/SKILL.md) | Restrained Remotion terminal inserts. | Liamrjohnston/remotion-motion-graphics-skill · MIT |
+| [`kinetic-typography`](skills/kinetic-typography/SKILL.md) | Kinetic typography: split-text reveals, stagger by char/word/line, variable weight, text on a path — CSS, GSAP, Framer Motion, Remotion. | [iart-ai/kinetic-typography-skills](https://github.com/iart-ai/kinetic-typography-skills) · MIT |
+
+The HyperFrames skills need Node.js (`npx hyperframes`); the Remotion ones need a Remotion project. Demo videos/previews from those repositories were left out to keep this repo light; the skill instructions, templates and references are intact.
+
 ## Edit Labs AI — paper-collage video plugin
 
 [`edit-labs-ai/`](edit-labs-ai/README.md) is a skill pack for vertical paper-collage videos (1080×1920, 24 fps). Each skill is a folder with a `SKILL.md`; they share the local engine in `edit-labs-ai/motor/` and the rules in `edit-labs-ai/REGRAS.md` (so `CLAUDE_PLUGIN_ROOT` = `edit-labs-ai/`).
